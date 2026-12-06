@@ -1,13 +1,13 @@
 {% set name = "mag2exp" %}
-{% set version = "0.64.0" %}
+{% set version = "0.64.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2c969c2c095d1112aded3f0beb1cdb7df59d9b5e4c52a755399109e37caf29cc
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: eee21e4593999455a2a00273b1f22ceff232cb0da569b96189a87e21be576138
 
 build:
   noarch: python
@@ -21,7 +21,7 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - oommfc >=0.66.0
+    - oommfc >=0.67.0
     - numpy >=1.19
     - scipy >=1.6
 
