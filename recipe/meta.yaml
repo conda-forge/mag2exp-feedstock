@@ -21,7 +21,7 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - oommfc >=0.66.0
+    - oommfc >=0.67.0
     - numpy >=1.19
     - scipy >=1.6
 
